@@ -11,6 +11,7 @@ import {
   SiMongodb,
   SiPostman,
   SiExpress,
+  SiSwagger,
 } from "react-icons/si";
 
 export const FigmaOriginalIcon = ({ size = 48, style = {} }) => (
@@ -48,6 +49,7 @@ export const skillGroups = [
       { name: "Git", icon: FaGitAlt, color: "#F05032" },
       { name: "Figma", icon: FigmaOriginalIcon, color: "transparent" }, 
       { name: "Postman", icon: SiPostman, color: "#FF6C37" },
+      { name: "Swagger", icon: SiSwagger, color: "#85EA2D" },
     ],
   },
 ];
